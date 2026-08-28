@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\uSamkelwe\\Desktop\\LearnAPIs\\Yena Yedwa\\Yena_Yedwa_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3BFC4DEE-5E64-4119-9E8F-8C697E90AB5F}|Yena_Yedwa_Project.csproj|c:\\users\\usamkelwe\\desktop\\learnapis\\yena yedwa\\yena_yedwa_project\\yena_yedwa_project.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3BFC4DEE-5E64-4119-9E8F-8C697E90AB5F}|Yena_Yedwa_Project.csproj|solutionrelative:yena_yedwa_project.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BFC4DEE-5E64-4119-9E8F-8C697E90AB5F}|Yena_Yedwa_Project.csproj|c:\\users\\usamkelwe\\desktop\\learnapis\\yena yedwa\\yena_yedwa_project\\models\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BFC4DEE-5E64-4119-9E8F-8C697E90AB5F}|Yena_Yedwa_Project.csproj|solutionrelative:models\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BFC4DEE-5E64-4119-9E8F-8C697E90AB5F}|Yena_Yedwa_Project.csproj|c:\\users\\usamkelwe\\desktop\\learnapis\\yena yedwa\\yena_yedwa_project\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BFC4DEE-5E64-4119-9E8F-8C697E90AB5F}|Yena_Yedwa_Project.csproj|solutionrelative:controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Yena_Yedwa_Project.http",
+              "DocumentMoniker": "C:\\Users\\uSamkelwe\\Desktop\\LearnAPIs\\Yena Yedwa\\Yena_Yedwa_Project\\Yena_Yedwa_Project.http",
+              "RelativeDocumentMoniker": "Yena_Yedwa_Project.http",
+              "ToolTip": "C:\\Users\\uSamkelwe\\Desktop\\LearnAPIs\\Yena Yedwa\\Yena_Yedwa_Project\\Yena_Yedwa_Project.http",
+              "RelativeToolTip": "Yena_Yedwa_Project.http",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-08-28T13:07:45.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\uSamkelwe\\Desktop\\LearnAPIs\\Yena Yedwa\\Yena_Yedwa_Project\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\uSamkelwe\\Desktop\\LearnAPIs\\Yena Yedwa\\Yena_Yedwa_Project\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-28T12:30:33.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Students.cs",
+              "DocumentMoniker": "C:\\Users\\uSamkelwe\\Desktop\\LearnAPIs\\Yena Yedwa\\Yena_Yedwa_Project\\Models\\Students.cs",
+              "RelativeDocumentMoniker": "Models\\Students.cs",
+              "ToolTip": "C:\\Users\\uSamkelwe\\Desktop\\LearnAPIs\\Yena Yedwa\\Yena_Yedwa_Project\\Models\\Students.cs",
+              "RelativeToolTip": "Models\\Students.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-28T12:20:47.268Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

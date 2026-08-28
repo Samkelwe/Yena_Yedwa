@@ -1,0 +1,40 @@
+@rootURL = http://localhost:5251
+
+GET {{rootURL}}/weatherforecast/
+Accept: application/json
+
+###
+// RETRIVE INFORMATION OF ALL STUDENTS 
+GET {{rootURL}}/api/students
+Accept: application/json
+
+###
+//RETIVE IFORMATION OF A SPECIFIC STUDENTS(USING ID)
+GET {{rootURL}}/api/students/1
+Accept: application/json
+
+###
+//ADD NEW STUDENT INFORMATION
+POST {{rootURL}}/api/students
+Content-Type: application/json
+{
+  "name": "Samkelwe Lombo",
+  "course": "Sport Management",
+  "age": 19,
+  "email": "yenayedwa@gmail.com"
+}
+
+###
+//Update STUDENT INFO
+PUT {{rootURL}}/api/students/1
+Content-Type: application/json
+{
+  "name": "Kamogelo Felicia Magaye",
+  "course": "Computer Systems Engineering",
+  "age": 32,
+  "email": "monkwemagaye@gmail.com"
+}
+
+###
+// DELETING STUDENT INFORMATION
+DELETE {{rootURL}}/api/students/1
